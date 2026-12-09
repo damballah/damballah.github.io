@@ -1,0 +1,6 @@
+Placez ici les trois fichiers proposés sur les pages de téléchargement, avec ces noms exacts :
+  - Harmos-sources.zip
+  - Harmos-windows.zip
+  - Harmos-setup.exe
+
+À chaque nouvelle version, remplacez-les en gardant les mêmes noms.
