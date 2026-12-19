@@ -1,0 +1,179 @@
+/* Habillages proposés (aperçu). Choix : ?habillage=atlas|terminal|journal|pop dans l'adresse, ou le sélecteur du pied de page.
+   Chaque habillage redéfinit les variables, la typographie et la forme des éléments ; le fonctionnement ne change pas. */
+
+/* =====================================================================
+   1. ATLAS — papier, encre et cartographie ancienne
+   ===================================================================== */
+:root[data-skin="atlas"] {
+  --bg: #efe7d6; --surface: #fbf7ee; --surface-2: #f2ead8; --border: rgba(60,40,20,.16); --border-strong: rgba(60,40,20,.32);
+  --text: #2b2118; --text-2: #6b5a48; --text-3: #8f7d69;
+  --accent: #a8461f; --accent-2: #c0582c; --accent-soft: #f3dfcf; --accent-ink: #fffaf2;
+  --info-bg: #eae3d0; --good-bg: #e3ead2; --warn-bg: #f4e2bf; --bad-bg: #f3d6cc;
+  --grid: #e2d8c3; --axis: #b9a98c;
+  --shadow: none; --radius: 3px; --radius-sm: 2px;
+  --font: 'IBM Plex Sans', system-ui, sans-serif; --mono: 'IBM Plex Mono', monospace; --display: 'Fraunces', Georgia, serif;
+  --seq-1: #f3e7cc; --seq-2: #e3c897; --seq-3: #cfa465; --seq-4: #b47b3d; --seq-5: #925625; --seq-6: #6c3916; --seq-7: #45220b;
+}
+:root[data-skin="atlas"][data-theme="dark"] {
+  --bg: #17130f; --surface: #211b15; --surface-2: #2a231b; --border: rgba(240,220,190,.12); --border-strong: rgba(240,220,190,.24);
+  --text: #f1e6d2; --text-2: #bfae94; --text-3: #8f8069;
+  --accent: #e08a5c; --accent-2: #f09b6b; --accent-soft: #3a2518; --accent-ink: #17130f;
+  --info-bg: #262019; --good-bg: #1f2618; --warn-bg: #2e2413; --bad-bg: #321b15; --grid: #332a20; --axis: #5a4c3b;
+  --seq-1: #3a2a1a; --seq-2: #5a3d22; --seq-3: #7f5529; --seq-4: #a76e33; --seq-5: #cc8c45; --seq-6: #e6b06c; --seq-7: #f6d9a6;
+}
+[data-skin="atlas"] body { background-image: radial-gradient(rgba(90,60,30,.05) 1px, transparent 1px); background-size: 5px 5px; }
+[data-skin="atlas"] h1, [data-skin="atlas"] h2, [data-skin="atlas"] .brand, [data-skin="atlas"] .kpi .v { font-family: var(--display); letter-spacing: -.005em; }
+[data-skin="atlas"] h1 { font-weight: 600; font-size: 2.2rem; }
+[data-skin="atlas"] h2 { font-weight: 600; }
+[data-skin="atlas"] .topbar { background: var(--surface); backdrop-filter: none; border-bottom: 3px double var(--border-strong); }
+[data-skin="atlas"] .brand small { font-family: var(--font); font-style: italic; text-transform: none; letter-spacing: 0; font-size: .78rem; }
+[data-skin="atlas"] nav.main a { border-radius: 0; font-variant: small-caps; letter-spacing: .04em; font-size: 1rem; }
+[data-skin="atlas"] nav.main a.on { background: transparent; border-bottom: 2px solid var(--accent); }
+[data-skin="atlas"] .card { border-color: var(--border-strong); }
+[data-skin="atlas"] .btn, [data-skin="atlas"] input[type=text], [data-skin="atlas"] input[type=search], [data-skin="atlas"] select, [data-skin="atlas"] .topsearch input, [data-skin="atlas"] .iconbtn { border-radius: 2px; }
+[data-skin="atlas"] .chip { border-radius: 2px; }
+[data-skin="atlas"] .tabs button[aria-selected="true"] { font-family: var(--display); }
+[data-skin="atlas"] .synth .l, [data-skin="atlas"] .kpi .l { font-variant: small-caps; letter-spacing: .05em; }
+[data-skin="atlas"] .mapwrap { border: 1px solid var(--border-strong); box-shadow: 0 0 0 4px var(--surface), 0 0 0 5px var(--border-strong); }
+
+/* =====================================================================
+   2. TERMINAL — écran cathodique, phosphore vert et ambre
+   ===================================================================== */
+:root[data-skin="terminal"] {
+  color-scheme: dark;
+  --bg: #070906; --surface: #0d110b; --surface-2: #141a10; --border: rgba(140,255,110,.16); --border-strong: rgba(140,255,110,.34);
+  --text: #c9f5b4; --text-2: #84b874; --text-3: #5b8550;
+  --accent: #ffb000; --accent-2: #ffc23d; --accent-soft: #2a1f05; --accent-ink: #070906;
+  --good: #8be35c; --good-bg: #10220b; --warn: #ffb000; --warn-bg: #261c05; --bad: #ff6e6e; --bad-bg: #2a0f0f; --info-bg: #0f1a12;
+  --grid: #1b2516; --axis: #3a5230;
+  --shadow: 0 0 0 1px rgba(140,255,110,.06), 0 0 24px rgba(120,255,90,.05);
+  --radius: 0; --radius-sm: 0;
+  --font: 'IBM Plex Mono', ui-monospace, monospace; --mono: 'IBM Plex Mono', monospace; --display: 'VT323', 'IBM Plex Mono', monospace;
+  --seq-1: #10260c; --seq-2: #1b4313; --seq-3: #26631b; --seq-4: #348726; --seq-5: #4fae38; --seq-6: #7fd65c; --seq-7: #c6f7a8;
+}
+:root[data-skin="terminal"][data-theme="light"] {
+  color-scheme: light;
+  /* version « listing imprimé » : papier vert pâle, encre noire */
+  --bg: #e9f1e2; --surface: #f6fbf1; --surface-2: #e3eedb; --border: rgba(20,60,20,.18); --border-strong: rgba(20,60,20,.36);
+  --text: #102010; --text-2: #3f5f3a; --text-3: #6b8566;
+  --accent: #9a5a00; --accent-2: #b36b00; --accent-soft: #f3e3c4; --accent-ink: #ffffff;
+  --good: #1f6b12; --good-bg: #dcefd2; --warn: #8a5a00; --warn-bg: #f6e8c6; --bad: #a3221a; --bad-bg: #f6dad6; --info-bg: #e0ecd8;
+  --grid: #d3e2c9; --axis: #9fb894; --shadow: none;
+  --seq-1: #dcefd0; --seq-2: #b5dca0; --seq-3: #86c26c; --seq-4: #58a242; --seq-5: #357f25; --seq-6: #1e5c14; --seq-7: #0c3a08;
+}
+[data-skin="terminal"] body { font-size: 14px; letter-spacing: .01em; }
+[data-skin="terminal"][data-theme="dark"] body { background-image: repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 1px, transparent 1px 3px); text-shadow: 0 0 6px rgba(140,255,110,.18); }
+[data-skin="terminal"] h1, [data-skin="terminal"] h2, [data-skin="terminal"] .kpi .v, [data-skin="terminal"] .brand { font-family: var(--display); font-weight: 400; letter-spacing: .02em; }
+[data-skin="terminal"] h1 { font-size: 2.6rem; text-transform: uppercase; }
+[data-skin="terminal"] h1::before { content: '> '; color: var(--accent); }
+[data-skin="terminal"] h2 { font-size: 1.7rem; text-transform: uppercase; }
+[data-skin="terminal"] .brand { font-size: 1.6rem; }
+[data-skin="terminal"] .brand small { font-family: var(--font); font-size: .66rem; }
+[data-skin="terminal"] .topbar { background: var(--surface); backdrop-filter: none; border-bottom: 1px dashed var(--border-strong); }
+[data-skin="terminal"] nav.main a { border-radius: 0; text-transform: uppercase; font-size: .82rem; }
+[data-skin="terminal"] nav.main a.on { background: var(--accent); color: var(--accent-ink); }
+[data-skin="terminal"] nav.main a.on::before { content: '['; } [data-skin="terminal"] nav.main a.on::after { content: ']'; }
+[data-skin="terminal"] .card { border-style: solid; }
+[data-skin="terminal"] .btn, [data-skin="terminal"] input[type=text], [data-skin="terminal"] input[type=search], [data-skin="terminal"] input[type=number], [data-skin="terminal"] select, [data-skin="terminal"] .topsearch input, [data-skin="terminal"] .iconbtn, [data-skin="terminal"] .chip { border-radius: 0; }
+[data-skin="terminal"] .btn { text-transform: uppercase; font-size: .82rem; letter-spacing: .04em; }
+[data-skin="terminal"] .btn.primary::before { content: '▶'; font-size: .7em; }
+[data-skin="terminal"] .tabs button { text-transform: uppercase; font-size: .82rem; }
+[data-skin="terminal"] .spinner { border-radius: 0; }
+[data-skin="terminal"] ::selection { background: var(--accent); color: var(--accent-ink); }
+
+/* =====================================================================
+   3. JOURNAL — data-journalisme, filets noirs et surligneur jaune
+   ===================================================================== */
+:root[data-skin="journal"] {
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #f4f4f1; --border: #d9d9d4; --border-strong: #111111;
+  --text: #111111; --text-2: #4d4d4d; --text-3: #7a7a7a;
+  --accent: #d0021b; --accent-2: #e3122b; --accent-soft: #fff1a8; --accent-ink: #ffffff;
+  --info-bg: #f4f4f1; --grid: #e6e6e1; --axis: #111111;
+  --shadow: none; --radius: 0; --radius-sm: 0;
+  --font: 'Source Serif 4', Georgia, serif; --mono: 'IBM Plex Mono', monospace; --display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --seq-1: #fff4c2; --seq-2: #ffe07a; --seq-3: #ffbf3c; --seq-4: #f78f2a; --seq-5: #e05a24; --seq-6: #b52a1e; --seq-7: #6f0f12;
+}
+:root[data-skin="journal"][data-theme="dark"] {
+  --bg: #0f0f0f; --surface: #141414; --surface-2: #1d1d1d; --border: #2e2e2e; --border-strong: #f2f2f2;
+  --text: #f2f2f2; --text-2: #b4b4b4; --text-3: #858585;
+  --accent: #ff4b5c; --accent-2: #ff6b78; --accent-soft: #4a4000; --accent-ink: #0f0f0f; --info-bg: #1b1b1b; --grid: #262626; --axis: #f2f2f2;
+  --seq-1: #3a1a0c; --seq-2: #6a2a12; --seq-3: #9b3d17; --seq-4: #cc5a1f; --seq-5: #ee8a2c; --seq-6: #ffc046; --seq-7: #ffe9a0;
+}
+[data-skin="journal"] body { font-size: 16px; }
+[data-skin="journal"] h1, [data-skin="journal"] h2, [data-skin="journal"] h3, [data-skin="journal"] .brand, [data-skin="journal"] nav.main, [data-skin="journal"] .btn, [data-skin="journal"] .tabs, [data-skin="journal"] .kpi .v, [data-skin="journal"] label.field, [data-skin="journal"] .chip, [data-skin="journal"] .synth .l { font-family: var(--display); }
+[data-skin="journal"] h1 { font-weight: 900; font-size: 2.5rem; letter-spacing: -.03em; line-height: 1.05; }
+[data-skin="journal"] h2 { font-weight: 800; text-transform: uppercase; font-size: 1rem; letter-spacing: .06em; border-top: 4px solid var(--text); padding-top: 8px; }
+[data-skin="journal"] .topbar { background: var(--surface); backdrop-filter: none; border-bottom: 1px solid var(--border-strong); box-shadow: 0 4px 0 -3px var(--border-strong), 0 6px 0 -3px var(--surface), 0 7px 0 -3px var(--border-strong); }
+[data-skin="journal"] .brand { font-weight: 900; font-size: 1.25rem; letter-spacing: -.02em; }
+[data-skin="journal"] nav.main a { border-radius: 0; font-weight: 700; color: var(--text); text-transform: uppercase; font-size: .8rem; letter-spacing: .06em; }
+[data-skin="journal"] nav.main a.on { background: var(--accent-soft); color: var(--text); }
+[data-skin="journal"] .card { border: 0; border-top: 2px solid var(--border-strong); }
+[data-skin="journal"] .synth { border: 0; border-top: 2px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); background: var(--border); }
+[data-skin="journal"] .btn, [data-skin="journal"] input[type=text], [data-skin="journal"] input[type=search], [data-skin="journal"] input[type=number], [data-skin="journal"] select, [data-skin="journal"] .topsearch input, [data-skin="journal"] .iconbtn, [data-skin="journal"] .chip { border-radius: 0; }
+[data-skin="journal"] .btn { font-weight: 700; border-color: var(--border-strong); }
+[data-skin="journal"] .btn.primary { background: var(--text); border-color: var(--text); color: var(--surface); }
+[data-skin="journal"] .chip.info { background: var(--accent-soft); color: var(--text); }
+[data-skin="journal"] .tabs { border-bottom: 2px solid var(--border-strong); }
+[data-skin="journal"] .tabs button[aria-selected="true"] { box-shadow: inset 0 -6px 0 var(--accent-soft); color: var(--text); }
+[data-skin="journal"] a { color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+[data-skin="journal"] nav.main a, [data-skin="journal"] .brand, [data-skin="journal"] a.btn { text-decoration: none; }
+[data-skin="journal"] .notice { border-left: 4px solid var(--border-strong); }
+
+/* =====================================================================
+   4. POP — néo-brutalisme : contours épais, ombres franches, couleurs vives
+   ===================================================================== */
+:root[data-skin="pop"] {
+  --bg: #fff3dc; --surface: #fffdf7; --surface-2: #ffe9c2; --border: #1a1a1a; --border-strong: #1a1a1a;
+  --text: #1a1a1a; --text-2: #3d3d3d; --text-3: #666;
+  --accent: #3a4fff; --accent-2: #5468ff; --accent-soft: #dfe3ff; --accent-ink: #ffffff;
+  --info-bg: #dff3ff; --good-bg: #d9f7e5; --warn-bg: #fff0b3; --bad-bg: #ffe0e6; --grid: #f1e2c6; --axis: #1a1a1a;
+  --shadow: 4px 4px 0 #1a1a1a; --radius: 14px; --radius-sm: 10px;
+  --font: 'Space Grotesk', system-ui, sans-serif; --mono: 'IBM Plex Mono', monospace; --display: 'Space Grotesk', system-ui, sans-serif;
+  --seq-1: #e4e7ff; --seq-2: #c2c9ff; --seq-3: #98a4ff; --seq-4: #6d7cff; --seq-5: #4757f2; --seq-6: #3040c2; --seq-7: #1d2785;
+}
+:root[data-skin="pop"][data-theme="dark"] {
+  --bg: #16132b; --surface: #211d3d; --surface-2: #2c2750; --border: #f5f0ff; --border-strong: #f5f0ff;
+  --text: #f5f0ff; --text-2: #cbc3ee; --text-3: #9d95c4;
+  --accent: #ffd23f; --accent-2: #ffdc66; --accent-soft: #3d3462; --accent-ink: #16132b;
+  --info-bg: #252048; --good-bg: #183428; --warn-bg: #3a3214; --bad-bg: #3d1a2a; --grid: #322c5a; --axis: #f5f0ff;
+  --shadow: 4px 4px 0 #000;
+  --seq-1: #2c2750; --seq-2: #3f3a8a; --seq-3: #4f55c4; --seq-4: #6a7cf0; --seq-5: #8fa5ff; --seq-6: #bccbff; --seq-7: #e8eeff;
+}
+[data-skin="pop"] h1, [data-skin="pop"] h2, [data-skin="pop"] .brand, [data-skin="pop"] .kpi .v { font-weight: 700; letter-spacing: -.03em; }
+[data-skin="pop"] h1 { font-size: 2.4rem; }
+[data-skin="pop"] .topbar { background: var(--accent-soft); backdrop-filter: none; border-bottom: 2px solid var(--border-strong); }
+[data-skin="pop"] nav.main a { border-radius: 999px; border: 2px solid transparent; font-weight: 600; color: var(--text); }
+[data-skin="pop"] nav.main a.on { background: var(--surface); border-color: var(--border-strong); color: var(--text); box-shadow: 2px 2px 0 var(--border-strong); }
+[data-skin="pop"] .card { border-width: 2px; }
+[data-skin="pop"] .btn, [data-skin="pop"] .iconbtn { border: 2px solid var(--border-strong); border-radius: 10px; box-shadow: 2px 2px 0 var(--border-strong); font-weight: 600; transition: transform .08s, box-shadow .08s; }
+[data-skin="pop"] .btn:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--border-strong); }
+[data-skin="pop"] .btn:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--border-strong); }
+[data-skin="pop"] input[type=text], [data-skin="pop"] input[type=search], [data-skin="pop"] input[type=number], [data-skin="pop"] select, [data-skin="pop"] .topsearch input { border: 2px solid var(--border-strong); border-radius: 10px; }
+[data-skin="pop"] .chip { border: 2px solid var(--border-strong); font-weight: 600; }
+[data-skin="pop"] .synth { border-width: 2px; box-shadow: var(--shadow); }
+[data-skin="pop"] .tabs button[aria-selected="true"] { background: #ffd23f; color: #1a1a1a; border-radius: 10px 10px 0 0; }
+[data-skin="pop"] .mapwrap { border: 2px solid var(--border-strong); box-shadow: var(--shadow); }
+[data-skin="pop"] .notice { border: 2px solid var(--border-strong); }
+
+/* sélecteur d'aperçu dans le pied de page */
+.skinpick { display: inline-flex; align-items: center; gap: 6px; }
+[data-skin="journal"] a.chip, [data-skin="journal"] .dscard a, [data-skin="journal"] .crumbs a { text-decoration: none; }
+
+/* logo du site selon l'habillage (version claire en mode sombre) */
+:root[data-skin="atlas"], :root[data-skin="journal"] { --logo: url(../img/logo/logo-noir-128.png); }
+:root[data-skin="atlas"][data-theme="dark"], :root[data-skin="journal"][data-theme="dark"] { --logo: url(../img/logo/logo-noir-clair-128.png); }
+:root[data-skin="terminal"] { --logo: url(../img/logo/logo-vert-clair-128.png); }
+:root[data-skin="terminal"][data-theme="light"] { --logo: url(../img/logo/logo-vert-128.png); }
+:root[data-skin="pop"] { --logo: url(../img/logo/logo-violet-128.png); }
+:root[data-skin="pop"][data-theme="dark"] { --logo: url(../img/logo/logo-violet-clair-128.png); }
+[data-skin="pop"] .brand .logo { transform: rotate(-6deg); }
+
+/* Standard : angles droits partout (cadres, boutons, champs, pastilles, cartes, fenêtres) ; seuls les éléments
+   ronds par nature (indicateur de chargement, points) le restent. */
+:root:not([data-skin]), :root[data-skin=""], :root[data-skin="standard"] { --radius: 0; --radius-sm: 0; }
+:root:not([data-skin]) *:not(.spinner), :root:not([data-skin]) *::before, :root:not([data-skin]) *::after,
+:root[data-skin=""] *:not(.spinner), :root[data-skin="standard"] *:not(.spinner) { border-radius: 0 !important; }
+/* Standard en mode jour : traits des cadres plus marqués */
+:root:not([data-skin]):not([data-theme="dark"]), :root[data-skin=""]:not([data-theme="dark"]), :root[data-skin="standard"]:not([data-theme="dark"]) {
+  --border: rgba(11,11,11,.22); --border-strong: rgba(11,11,11,.34);
+}
