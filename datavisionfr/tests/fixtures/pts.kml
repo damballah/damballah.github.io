@@ -1,0 +1,4 @@
+<?xml version="1.0"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<Placemark><name>Lille</name><ExtendedData><Data name="pop"><value>236234</value></Data></ExtendedData><Point><coordinates>3.0573,50.6292</coordinates></Point></Placemark>
+<Placemark><name>Wasquehal</name><ExtendedData><Data name="pop"><value>20000</value></Data></ExtendedData><Point><coordinates>3.13,50.67</coordinates></Point></Placemark>
+</Document></kml>

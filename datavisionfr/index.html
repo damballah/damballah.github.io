@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DataVision France — explorer les données publiques</title>
+  <meta name="description" content="Explorez, comprenez et visualisez les jeux de données publics de data.gouv.fr : aperçus, graphiques et carte de France interactive.">
+  <link rel="icon" type="image/png" href="img/logo/favicon-bleu.png" id="favicon">
+  <meta property="og:title" content="DataVision France">
+  <meta property="og:description" content="Explorer, visualiser et cartographier les données publiques de data.gouv.fr en un clic.">
+  <meta property="og:image" content="img/logo/logo-bleu.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="css/fonts.css?v=20261219e">
+  <link rel="stylesheet" href="css/app.css?v=20261219e">
+  <link rel="stylesheet" href="css/skins.css?v=20261219e">
+  <script>
+    // thème appliqué avant l'affichage pour éviter un flash
+    (function () { try { localStorage.removeItem('dv:theme'); var t = localStorage.getItem('dv:mode'); t = t ? JSON.parse(t) : 'light'; document.documentElement.dataset.theme = t === 'dark' ? 'dark' : 'light'; } catch (e) { document.documentElement.dataset.theme = 'light'; } })();
+    // habillage (aperçu des propositions) : ?habillage=… dans l'adresse, sinon le dernier choisi
+    (function () { try { var q = new URLSearchParams(location.search).get('habillage'); var s = q !== null ? q : JSON.parse(localStorage.getItem('dv:skin') || '""'); if (q !== null) localStorage.setItem('dv:skin', JSON.stringify(q)); if (['atlas','terminal','journal','pop'].indexOf(s) >= 0) document.documentElement.dataset.skin = s; } catch (e) {} })();
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="topbar">
+    <div class="in">
+      <a class="brand" href="#/" aria-label="DataVision France, accueil">
+        <span class="logo" aria-hidden="true"></span>
+        <span>DataVision France<small>Données publiques visualisées</small></span>
+      </a>
+      <button class="iconbtn menubtn" id="menubtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav class="main" id="nav" aria-label="Navigation principale">
+        <a href="#/" data-route="/">Accueil</a>
+        <a href="#/explorer" data-route="/explorer">Explorer</a>
+        <a href="#/carte" data-route="/carte">Carte</a>
+        <a href="#/comparer" data-route="/comparer">Comparer</a>
+        <a href="#/commune" data-route="/commune">Ma commune</a>
+        <a href="#/mon-espace" data-route="/mon-espace">Mon espace</a>
+        <a href="#/a-propos" data-route="/a-propos">À propos</a>
+      </nav>
+      <form class="topsearch" id="topsearch" role="search">
+        <label class="sr" for="topq">Rechercher un jeu de données</label>
+        <input id="topq" type="search" placeholder="Rechercher…" aria-label="Rechercher un jeu de données" autocomplete="off">
+      </form>
+      <label class="skinpick" title="Thème du site"><span class="sr">Thème du site</span><span aria-hidden="true">🎨</span><select id="skinsel" aria-label="Thème du site"><option value="">Standard</option><option value="atlas">Atlas</option><option value="terminal">Terminal</option><option value="journal">Journal</option><option value="pop">Pop</option></select></label>
+      <button class="iconbtn" id="themebtn" aria-label="Basculer le mode clair / sombre" title="Mode clair / sombre">☾</button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="loading"><span class="spinner"></span> Chargement…</div>
+  </main>
+  <footer class="site">
+    <div class="in">
+      <span>DataVision France — couche d'exploration au-dessus de <a href="https://www.data.gouv.fr" target="_blank" rel="noopener">data.gouv.fr</a>. Les données restent celles de leurs producteurs, sous leurs licences.</span>
+      <span><a href="#/a-propos">Méthode, sources et limites</a></span>
+    </div>
+  </footer>
+  <script>
+    // Ouvert en double-cliquant sur index.html (file://) : le navigateur bloque les modules, le site ne peut pas démarrer.
+    if (location.protocol === 'file:') {
+      document.getElementById('main').innerHTML = '<div class="notice warn" style="max-width:760px"><span class="ico">⚠</span><div><b>Le site ne peut pas démarrer en ouvrant directement le fichier index.html.</b><br>Les navigateurs bloquent alors une partie du code par sécurité. Deux solutions :<ul><li>sur ton PC : double-clique sur <b>lancer.bat</b> (dans le dossier du site), puis va sur <b>http://localhost:8000</b> ;</li><li>ou mets le dossier en ligne sur GitHub Pages : <b>https://damballah.github.io/datavisionfr/</b>.</li></ul></div></div>';
+    } else {
+      setTimeout(function () { var m = document.getElementById('main'); if (m && m.querySelector('.loading') && !window.__dvStarted) m.innerHTML = '<div class="notice bad"><span class="ico">⚠</span><div><b>Le site n\'a pas réussi à démarrer.</b> Un fichier n\'a pas pu être chargé : vérifie que tout le dossier du site a bien été copié (dossiers js, css, data, vendor), puis recharge la page.</div></div>'; }, 15000);
+    }
+  </script>
+  <noscript><p style="padding:20px">DataVision France nécessite JavaScript pour interroger les API de data.gouv.fr.</p></noscript>
+</body>
+</html>
