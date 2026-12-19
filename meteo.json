@@ -1,0 +1,1294 @@
+{
+ "frames": [
+  {
+   "t": "2026-12-16T15:00:00Z",
+   "nuages": "nuages_20261216T15.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 15:00",
+    "GOES-Est 14:40",
+    "GOES-Ouest 14:40",
+    "Himawari 14:30",
+    "Meteosat 0° 14:30",
+    "Meteosat océan Indien 14:30"
+   ],
+   "nuages_t": "2026-12-16T14:40:00Z",
+   "pluie": "pluie_20261216T15.png",
+   "pluie_t": "2026-12-16T09:30:00Z",
+   "vents": "vents_20261216T15.png",
+   "vents_run": "2026-12-16T12:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-16T16:00:00Z",
+   "nuages": "nuages_20261216T16.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 16:00",
+    "GOES-Est 15:40",
+    "GOES-Ouest 15:40",
+    "Himawari 15:40",
+    "Meteosat 0° 15:30",
+    "Meteosat océan Indien 15:30"
+   ],
+   "nuages_t": "2026-12-16T15:40:00Z",
+   "pluie": "pluie_20261216T16.png",
+   "pluie_t": "2026-12-16T10:30:00Z",
+   "vents": "vents_20261216T16.png",
+   "vents_run": "2026-12-16T12:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-16T17:00:00Z",
+   "nuages": "nuages_20261216T17.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 17:00",
+    "GOES-Est 16:40",
+    "GOES-Ouest 16:40",
+    "Himawari 16:40",
+    "Meteosat 0° 16:30",
+    "Meteosat océan Indien 16:30"
+   ],
+   "nuages_t": "2026-12-16T16:40:00Z",
+   "pluie": "pluie_20261216T17.png",
+   "pluie_t": "2026-12-16T11:30:00Z",
+   "vents": "vents_20261216T17.png",
+   "vents_run": "2026-12-16T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-16T18:00:00Z",
+   "nuages": "nuages_20261216T18.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 18:00",
+    "GOES-Est 17:40",
+    "GOES-Ouest 17:40",
+    "Himawari 17:40",
+    "Meteosat 0° 17:30",
+    "Meteosat océan Indien 17:30"
+   ],
+   "nuages_t": "2026-12-16T17:40:00Z",
+   "pluie": "pluie_20261216T18.png",
+   "pluie_t": "2026-12-16T12:30:00Z",
+   "vents": "vents_20261216T18.png",
+   "vents_run": "2026-12-16T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-16T19:00:00Z",
+   "nuages": "nuages_20261216T19.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 19:00",
+    "GOES-Est 18:40",
+    "GOES-Ouest 18:40",
+    "Himawari 18:40",
+    "Meteosat 0° 18:30",
+    "Meteosat océan Indien 18:30"
+   ],
+   "nuages_t": "2026-12-16T18:40:00Z",
+   "pluie": "pluie_20261216T19.png",
+   "pluie_t": "2026-12-16T13:30:00Z",
+   "vents": "vents_20261216T19.png",
+   "vents_run": "2026-12-16T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-16T20:00:00Z",
+   "nuages": "nuages_20261216T20.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 20:00",
+    "GOES-Est 19:40",
+    "GOES-Ouest 19:40",
+    "Himawari 19:40",
+    "Meteosat 0° 19:30",
+    "Meteosat océan Indien 19:30"
+   ],
+   "nuages_t": "2026-12-16T19:40:00Z",
+   "pluie": "pluie_20261216T20.png",
+   "pluie_t": "2026-12-16T14:30:00Z",
+   "vents": "vents_20261216T20.png",
+   "vents_run": "2026-12-16T12:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-16T21:00:00Z",
+   "nuages": "nuages_20261216T21.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 21:00",
+    "GOES-Est 20:40",
+    "GOES-Ouest 20:40",
+    "Himawari 20:40",
+    "Meteosat 0° 20:30",
+    "Meteosat océan Indien 20:30"
+   ],
+   "nuages_t": "2026-12-16T20:40:00Z",
+   "pluie": "pluie_20261216T21.png",
+   "pluie_t": "2026-12-16T15:30:00Z",
+   "vents": "vents_20261216T21.png",
+   "vents_run": "2026-12-16T18:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-16T22:00:00Z",
+   "nuages": "nuages_20261216T22.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 22:00",
+    "GOES-Est 21:40",
+    "GOES-Ouest 21:40",
+    "Himawari 21:40",
+    "Meteosat 0° 21:30",
+    "Meteosat océan Indien 21:30"
+   ],
+   "nuages_t": "2026-12-16T21:40:00Z",
+   "pluie": "pluie_20261216T22.png",
+   "pluie_t": "2026-12-16T16:30:00Z",
+   "vents": "vents_20261216T22.png",
+   "vents_run": "2026-12-16T18:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-16T23:00:00Z",
+   "nuages": "nuages_20261216T23.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 23:00",
+    "GOES-Est 22:40",
+    "GOES-Ouest 22:40",
+    "Himawari 22:40",
+    "Meteosat 0° 22:30",
+    "Meteosat océan Indien 22:30"
+   ],
+   "nuages_t": "2026-12-16T22:40:00Z",
+   "pluie": "pluie_20261216T23.png",
+   "pluie_t": "2026-12-16T17:30:00Z",
+   "vents": "vents_20261216T23.png",
+   "vents_run": "2026-12-16T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T00:00:00Z",
+   "nuages": "nuages_20261217T00.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 00:00",
+    "GOES-Est 23:40",
+    "GOES-Ouest 23:40",
+    "Himawari 23:40",
+    "Meteosat 0° 23:30",
+    "Meteosat océan Indien 23:30"
+   ],
+   "nuages_t": "2026-12-16T23:40:00Z",
+   "pluie": "pluie_20261217T00.png",
+   "pluie_t": "2026-12-16T18:30:00Z",
+   "vents": "vents_20261217T00.png",
+   "vents_run": "2026-12-16T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T01:00:00Z",
+   "nuages": "nuages_20261217T01.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 01:00",
+    "GOES-Est 00:40",
+    "GOES-Ouest 00:40",
+    "Himawari 00:40",
+    "Meteosat 0° 00:30",
+    "Meteosat océan Indien 00:30"
+   ],
+   "nuages_t": "2026-12-17T00:40:00Z",
+   "pluie": "pluie_20261217T01.png",
+   "pluie_t": "2026-12-16T19:30:00Z",
+   "vents": "vents_20261217T01.png",
+   "vents_run": "2026-12-16T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T02:00:00Z",
+   "nuages": "nuages_20261217T02.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 02:00",
+    "GOES-Est 01:40",
+    "GOES-Ouest 01:40",
+    "Himawari 01:40",
+    "Meteosat 0° 01:30",
+    "Meteosat océan Indien 01:30"
+   ],
+   "nuages_t": "2026-12-17T01:40:00Z",
+   "pluie": "pluie_20261217T02.png",
+   "pluie_t": "2026-12-16T20:30:00Z",
+   "vents": "vents_20261217T02.png",
+   "vents_run": "2026-12-16T18:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-17T03:00:00Z",
+   "nuages": "nuages_20261217T03.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 03:00",
+    "GOES-Est 02:40",
+    "GOES-Ouest 02:40",
+    "Himawari 02:30",
+    "Meteosat 0° 02:30",
+    "Meteosat océan Indien 02:30"
+   ],
+   "nuages_t": "2026-12-17T02:40:00Z",
+   "pluie": "pluie_20261217T03.png",
+   "pluie_t": "2026-12-16T21:30:00Z",
+   "vents": "vents_20261217T03.png",
+   "vents_run": "2026-12-17T00:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-17T04:00:00Z",
+   "nuages": "nuages_20261217T04.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 04:00",
+    "GOES-Est 03:40",
+    "GOES-Ouest 03:40",
+    "Himawari 03:40",
+    "Meteosat 0° 03:30",
+    "Meteosat océan Indien 03:30"
+   ],
+   "nuages_t": "2026-12-17T03:40:00Z",
+   "pluie": "pluie_20261217T04.png",
+   "pluie_t": "2026-12-16T22:30:00Z",
+   "vents": "vents_20261217T04.png",
+   "vents_run": "2026-12-17T00:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-17T05:00:00Z",
+   "nuages": "nuages_20261217T05.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 05:00",
+    "GOES-Est 04:40",
+    "GOES-Ouest 04:40",
+    "Himawari 04:40",
+    "Meteosat 0° 04:30",
+    "Meteosat océan Indien 04:30"
+   ],
+   "nuages_t": "2026-12-17T04:40:00Z",
+   "pluie": "pluie_20261217T05.png",
+   "pluie_t": "2026-12-16T23:30:00Z",
+   "vents": "vents_20261217T05.png",
+   "vents_run": "2026-12-17T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T06:00:00Z",
+   "nuages": "nuages_20261217T06.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 06:00",
+    "GOES-Est 05:40",
+    "GOES-Ouest 05:40",
+    "Himawari 05:40",
+    "Meteosat 0° 05:30",
+    "Meteosat océan Indien 05:30"
+   ],
+   "nuages_t": "2026-12-17T05:40:00Z",
+   "pluie": "pluie_20261217T06.png",
+   "pluie_t": "2026-12-17T00:30:00Z",
+   "vents": "vents_20261217T06.png",
+   "vents_run": "2026-12-17T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T07:00:00Z",
+   "nuages": "nuages_20261217T07.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 07:00",
+    "GOES-Est 06:40",
+    "GOES-Ouest 06:40",
+    "Himawari 06:40",
+    "Meteosat 0° 06:30",
+    "Meteosat océan Indien 06:30"
+   ],
+   "nuages_t": "2026-12-17T06:40:00Z",
+   "pluie": "pluie_20261217T07.png",
+   "pluie_t": "2026-12-17T01:30:00Z",
+   "vents": "vents_20261217T07.png",
+   "vents_run": "2026-12-17T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T08:00:00Z",
+   "nuages": "nuages_20261217T08.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 08:00",
+    "GOES-Est 07:40",
+    "GOES-Ouest 07:40",
+    "Himawari 07:40",
+    "Meteosat 0° 07:30",
+    "Meteosat océan Indien 07:30"
+   ],
+   "nuages_t": "2026-12-17T07:40:00Z",
+   "pluie": "pluie_20261217T08.png",
+   "pluie_t": "2026-12-17T02:30:00Z",
+   "vents": "vents_20261217T08.png",
+   "vents_run": "2026-12-17T00:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-17T09:00:00Z",
+   "nuages": "nuages_20261217T09.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 09:00",
+    "GOES-Est 08:40",
+    "GOES-Ouest 08:40",
+    "Himawari 08:40",
+    "Meteosat 0° 08:30",
+    "Meteosat océan Indien 08:30"
+   ],
+   "nuages_t": "2026-12-17T08:40:00Z",
+   "pluie": "pluie_20261217T09.png",
+   "pluie_t": "2026-12-17T03:30:00Z",
+   "vents": "vents_20261217T09.png",
+   "vents_run": "2026-12-17T06:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-17T10:00:00Z",
+   "nuages": "nuages_20261217T10.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 10:00",
+    "GOES-Est 09:40",
+    "GOES-Ouest 09:40",
+    "Himawari 09:40",
+    "Meteosat 0° 09:30",
+    "Meteosat océan Indien 09:30"
+   ],
+   "nuages_t": "2026-12-17T09:40:00Z",
+   "pluie": "pluie_20261217T10.png",
+   "pluie_t": "2026-12-17T04:30:00Z",
+   "vents": "vents_20261217T10.png",
+   "vents_run": "2026-12-17T06:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-17T11:00:00Z",
+   "nuages": "nuages_20261217T11.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 11:00",
+    "GOES-Est 10:40",
+    "GOES-Ouest 10:40",
+    "Himawari 10:40",
+    "Meteosat 0° 10:30",
+    "Meteosat océan Indien 10:30"
+   ],
+   "nuages_t": "2026-12-17T10:40:00Z",
+   "pluie": "pluie_20261217T11.png",
+   "pluie_t": "2026-12-17T05:30:00Z",
+   "vents": "vents_20261217T11.png",
+   "vents_run": "2026-12-17T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T12:00:00Z",
+   "nuages": "nuages_20261217T12.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 12:00",
+    "GOES-Est 11:40",
+    "GOES-Ouest 11:40",
+    "Himawari 11:40",
+    "Meteosat 0° 11:30",
+    "Meteosat océan Indien 11:30"
+   ],
+   "nuages_t": "2026-12-17T11:40:00Z",
+   "pluie": "pluie_20261217T12.png",
+   "pluie_t": "2026-12-17T06:30:00Z",
+   "vents": "vents_20261217T12.png",
+   "vents_run": "2026-12-17T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T13:00:00Z",
+   "nuages": "nuages_20261217T13.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 13:00",
+    "GOES-Est 12:30",
+    "GOES-Ouest 12:40",
+    "Himawari 12:30",
+    "Meteosat 0° 12:30",
+    "Meteosat océan Indien 12:30"
+   ],
+   "nuages_t": "2026-12-17T12:40:00Z",
+   "pluie": "pluie_20261217T13.png",
+   "pluie_t": "2026-12-17T07:30:00Z",
+   "vents": "vents_20261217T13.png",
+   "vents_run": "2026-12-17T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T14:00:00Z",
+   "nuages": "nuages_20261217T14.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 14:00",
+    "GOES-Est 12:30",
+    "GOES-Ouest 12:40",
+    "Himawari 12:30",
+    "Meteosat 0° 13:30",
+    "Meteosat océan Indien 13:30"
+   ],
+   "nuages_t": "2026-12-17T13:30:00Z",
+   "pluie": "pluie_20261217T14.png",
+   "pluie_t": "2026-12-17T07:30:00Z",
+   "vents": "vents_20261217T14.png",
+   "vents_run": "2026-12-17T06:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-17T15:00:00Z",
+   "nuages": "nuages_20261217T15.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 15:00",
+    "Meteosat 0° 14:30",
+    "Meteosat océan Indien 14:30"
+   ],
+   "nuages_t": "2026-12-17T14:30:00Z",
+   "pluie": "pluie_20261217T15.png",
+   "pluie_t": "2026-12-17T07:30:00Z",
+   "vents": "vents_20261217T15.png",
+   "vents_run": "2026-12-17T12:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-17T16:00:00Z",
+   "nuages": "nuages_20261217T16.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 16:00",
+    "Meteosat 0° 15:30",
+    "Meteosat océan Indien 15:30"
+   ],
+   "nuages_t": "2026-12-17T15:30:00Z",
+   "pluie": "pluie_20261217T16.png",
+   "pluie_t": "2026-12-17T07:30:00Z",
+   "vents": "vents_20261217T16.png",
+   "vents_run": "2026-12-17T12:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-17T17:00:00Z",
+   "nuages": "nuages_20261217T17.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 17:00",
+    "Meteosat 0° 16:30",
+    "Meteosat océan Indien 16:30"
+   ],
+   "nuages_t": "2026-12-17T16:30:00Z",
+   "pluie": "pluie_20261217T17.png",
+   "pluie_t": "2026-12-17T07:30:00Z",
+   "vents": "vents_20261217T17.png",
+   "vents_run": "2026-12-17T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T18:00:00Z",
+   "nuages": "nuages_20261217T18.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 18:00",
+    "GOES-Est 17:40",
+    "GOES-Ouest 17:40",
+    "Himawari 17:40",
+    "Meteosat 0° 17:30",
+    "Meteosat océan Indien 17:30"
+   ],
+   "nuages_t": "2026-12-17T17:40:00Z",
+   "pluie": "pluie_20261217T18.png",
+   "pluie_t": "2026-12-17T12:30:00Z",
+   "vents": "vents_20261217T18.png",
+   "vents_run": "2026-12-17T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T19:00:00Z",
+   "nuages": "nuages_20261217T19.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 19:00",
+    "GOES-Est 18:40",
+    "GOES-Ouest 18:40",
+    "Himawari 18:40",
+    "Meteosat 0° 18:30",
+    "Meteosat océan Indien 18:30"
+   ],
+   "nuages_t": "2026-12-17T18:40:00Z",
+   "pluie": "pluie_20261217T19.png",
+   "pluie_t": "2026-12-17T13:30:00Z",
+   "vents": "vents_20261217T19.png",
+   "vents_run": "2026-12-17T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-17T20:00:00Z",
+   "nuages": "nuages_20261217T20.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 20:00",
+    "GOES-Est 19:30",
+    "GOES-Ouest 19:40",
+    "Himawari 19:40",
+    "Meteosat 0° 19:30",
+    "Meteosat océan Indien 19:30"
+   ],
+   "nuages_t": "2026-12-17T19:40:00Z",
+   "pluie": "pluie_20261217T20.png",
+   "pluie_t": "2026-12-17T14:30:00Z",
+   "vents": "vents_20261217T20.png",
+   "vents_run": "2026-12-17T12:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-17T21:00:00Z",
+   "nuages": "nuages_20261217T21.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 21:00",
+    "GOES-Est 20:40",
+    "GOES-Ouest 20:40",
+    "Himawari 20:40",
+    "Meteosat 0° 20:30",
+    "Meteosat océan Indien 20:30"
+   ],
+   "nuages_t": "2026-12-17T20:40:00Z",
+   "pluie": "pluie_20261217T21.png",
+   "pluie_t": "2026-12-17T15:30:00Z",
+   "vents": "vents_20261217T21.png",
+   "vents_run": "2026-12-17T18:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-17T22:00:00Z",
+   "nuages": "nuages_20261217T22.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 19:00",
+    "GOES-Est 21:40",
+    "GOES-Ouest 21:40",
+    "Himawari 21:40",
+    "Meteosat 0° 21:30",
+    "Meteosat océan Indien 21:30"
+   ],
+   "nuages_t": "2026-12-17T21:40:00Z",
+   "pluie": "pluie_20261217T22.png",
+   "pluie_t": "2026-12-17T16:30:00Z",
+   "vents": "vents_20261217T22.png",
+   "vents_run": "2026-12-17T18:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-17T23:00:00Z",
+   "nuages": "nuages_20261217T23.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 20:00",
+    "GOES-Est 22:40",
+    "GOES-Ouest 22:40",
+    "Himawari 22:40",
+    "Meteosat 0° 22:30",
+    "Meteosat océan Indien 22:30"
+   ],
+   "nuages_t": "2026-12-17T22:40:00Z",
+   "pluie": "pluie_20261217T23.png",
+   "pluie_t": "2026-12-17T17:30:00Z",
+   "vents": "vents_20261217T23.png",
+   "vents_run": "2026-12-17T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T00:00:00Z",
+   "nuages": "nuages_20261218T00.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 00:00",
+    "GOES-Est 23:40",
+    "GOES-Ouest 23:40",
+    "Himawari 23:40",
+    "Meteosat 0° 23:30",
+    "Meteosat océan Indien 23:30"
+   ],
+   "nuages_t": "2026-12-17T23:40:00Z",
+   "pluie": "pluie_20261218T00.png",
+   "pluie_t": "2026-12-17T18:30:00Z",
+   "vents": "vents_20261218T00.png",
+   "vents_run": "2026-12-17T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T01:00:00Z",
+   "nuages": "nuages_20261218T01.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 01:00",
+    "GOES-Est 00:40",
+    "GOES-Ouest 00:40",
+    "Himawari 00:40",
+    "Meteosat 0° 00:30",
+    "Meteosat océan Indien 00:30"
+   ],
+   "nuages_t": "2026-12-18T00:40:00Z",
+   "pluie": "pluie_20261218T01.png",
+   "pluie_t": "2026-12-17T19:30:00Z",
+   "vents": "vents_20261218T01.png",
+   "vents_run": "2026-12-17T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T02:00:00Z",
+   "nuages": "nuages_20261218T02.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 02:00",
+    "GOES-Est 01:40",
+    "GOES-Ouest 01:40",
+    "Himawari 01:40",
+    "Meteosat 0° 01:30",
+    "Meteosat océan Indien 01:30"
+   ],
+   "nuages_t": "2026-12-18T01:40:00Z",
+   "pluie": "pluie_20261218T02.png",
+   "pluie_t": "2026-12-17T20:30:00Z",
+   "vents": "vents_20261218T02.png",
+   "vents_run": "2026-12-17T18:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-18T03:00:00Z",
+   "nuages": "nuages_20261218T03.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 03:00",
+    "GOES-Est 02:40",
+    "GOES-Ouest 02:40",
+    "Himawari 02:30",
+    "Meteosat 0° 02:30",
+    "Meteosat océan Indien 02:30"
+   ],
+   "nuages_t": "2026-12-18T02:40:00Z",
+   "pluie": "pluie_20261218T03.png",
+   "pluie_t": "2026-12-17T21:30:00Z",
+   "vents": "vents_20261218T03.png",
+   "vents_run": "2026-12-18T00:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-18T04:00:00Z",
+   "nuages": "nuages_20261218T04.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 04:00",
+    "GOES-Est 03:40",
+    "GOES-Ouest 03:40",
+    "Himawari 03:40",
+    "Meteosat 0° 03:30",
+    "Meteosat océan Indien 03:30"
+   ],
+   "nuages_t": "2026-12-18T03:40:00Z",
+   "pluie": "pluie_20261218T04.png",
+   "pluie_t": "2026-12-17T22:30:00Z",
+   "vents": "vents_20261218T04.png",
+   "vents_run": "2026-12-18T00:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-18T05:00:00Z",
+   "nuages": "nuages_20261218T05.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 05:00",
+    "GOES-Est 04:40",
+    "GOES-Ouest 04:40",
+    "Himawari 04:40",
+    "Meteosat 0° 04:30",
+    "Meteosat océan Indien 04:30"
+   ],
+   "nuages_t": "2026-12-18T04:40:00Z",
+   "pluie": "pluie_20261218T05.png",
+   "pluie_t": "2026-12-17T23:30:00Z",
+   "vents": "vents_20261218T05.png",
+   "vents_run": "2026-12-18T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T06:00:00Z",
+   "nuages": "nuages_20261218T06.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 06:00",
+    "GOES-Est 05:40",
+    "GOES-Ouest 05:40",
+    "Himawari 05:40",
+    "Meteosat 0° 05:30",
+    "Meteosat océan Indien 05:30"
+   ],
+   "nuages_t": "2026-12-18T05:40:00Z",
+   "pluie": "pluie_20261218T06.png",
+   "pluie_t": "2026-12-18T00:30:00Z",
+   "vents": "vents_20261218T06.png",
+   "vents_run": "2026-12-18T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T07:00:00Z",
+   "nuages": "nuages_20261218T07.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 04:00",
+    "GOES-Est 06:40",
+    "GOES-Ouest 06:40",
+    "Himawari 06:40",
+    "Meteosat 0° 06:30",
+    "Meteosat océan Indien 06:30"
+   ],
+   "nuages_t": "2026-12-18T06:40:00Z",
+   "pluie": "pluie_20261218T07.png",
+   "pluie_t": "2026-12-18T01:30:00Z",
+   "vents": "vents_20261218T07.png",
+   "vents_run": "2026-12-18T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T08:00:00Z",
+   "nuages": "nuages_20261218T08.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 08:00",
+    "GOES-Est 07:40",
+    "GOES-Ouest 07:40",
+    "Himawari 07:40",
+    "Meteosat 0° 07:30",
+    "Meteosat océan Indien 07:30"
+   ],
+   "nuages_t": "2026-12-18T07:40:00Z",
+   "pluie": "pluie_20261218T08.png",
+   "pluie_t": "2026-12-18T02:30:00Z",
+   "vents": "vents_20261218T08.png",
+   "vents_run": "2026-12-18T00:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-18T09:00:00Z",
+   "nuages": "nuages_20261218T09.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 09:00",
+    "GOES-Est 08:40",
+    "GOES-Ouest 08:40",
+    "Himawari 08:40",
+    "Meteosat 0° 08:30",
+    "Meteosat océan Indien 08:30"
+   ],
+   "nuages_t": "2026-12-18T08:40:00Z",
+   "pluie": "pluie_20261218T09.png",
+   "pluie_t": "2026-12-18T03:30:00Z",
+   "vents": "vents_20261218T09.png",
+   "vents_run": "2026-12-18T06:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-18T10:00:00Z",
+   "nuages": "nuages_20261218T10.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 07:00",
+    "GOES-Est 09:40",
+    "GOES-Ouest 09:40",
+    "Himawari 09:40",
+    "Meteosat 0° 09:30",
+    "Meteosat océan Indien 09:30"
+   ],
+   "nuages_t": "2026-12-18T09:40:00Z",
+   "pluie": "pluie_20261218T10.png",
+   "pluie_t": "2026-12-18T04:30:00Z",
+   "vents": "vents_20261218T10.png",
+   "vents_run": "2026-12-18T06:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-18T11:00:00Z",
+   "nuages": "nuages_20261218T11.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 08:00",
+    "GOES-Est 10:40",
+    "GOES-Ouest 10:40",
+    "Himawari 10:40",
+    "Meteosat 0° 10:30",
+    "Meteosat océan Indien 10:30"
+   ],
+   "nuages_t": "2026-12-18T10:40:00Z",
+   "pluie": "pluie_20261218T11.png",
+   "pluie_t": "2026-12-18T05:30:00Z",
+   "vents": "vents_20261218T11.png",
+   "vents_run": "2026-12-18T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T12:00:00Z",
+   "nuages": "nuages_20261218T12.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 12:00",
+    "GOES-Est 11:40",
+    "GOES-Ouest 11:40",
+    "Himawari 11:40",
+    "Meteosat 0° 11:30",
+    "Meteosat océan Indien 11:30"
+   ],
+   "nuages_t": "2026-12-18T11:40:00Z",
+   "pluie": "pluie_20261218T12.png",
+   "pluie_t": "2026-12-18T06:30:00Z",
+   "vents": "vents_20261218T12.png",
+   "vents_run": "2026-12-18T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T13:00:00Z",
+   "nuages": "nuages_20261218T13.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 13:00",
+    "GOES-Est 12:40",
+    "GOES-Ouest 12:40",
+    "Himawari 12:40",
+    "Meteosat 0° 12:30",
+    "Meteosat océan Indien 12:30"
+   ],
+   "nuages_t": "2026-12-18T12:40:00Z",
+   "pluie": "pluie_20261218T13.png",
+   "pluie_t": "2026-12-18T07:30:00Z",
+   "vents": "vents_20261218T13.png",
+   "vents_run": "2026-12-18T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T14:00:00Z",
+   "nuages": "nuages_20261218T14.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 14:00",
+    "GOES-Est 13:40",
+    "GOES-Ouest 13:40",
+    "Himawari 13:40",
+    "Meteosat 0° 13:30",
+    "Meteosat océan Indien 13:30"
+   ],
+   "nuages_t": "2026-12-18T13:40:00Z",
+   "pluie": "pluie_20261218T14.png",
+   "pluie_t": "2026-12-18T08:30:00Z",
+   "vents": "vents_20261218T14.png",
+   "vents_run": "2026-12-18T06:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-18T15:00:00Z",
+   "nuages": "nuages_20261218T15.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 15:00",
+    "GOES-Est 14:40",
+    "GOES-Ouest 14:40",
+    "Himawari 14:30",
+    "Meteosat 0° 14:30",
+    "Meteosat océan Indien 14:30"
+   ],
+   "nuages_t": "2026-12-18T14:40:00Z",
+   "pluie": "pluie_20261218T15.png",
+   "pluie_t": "2026-12-18T09:30:00Z",
+   "vents": "vents_20261218T15.png",
+   "vents_run": "2026-12-18T12:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-18T16:00:00Z",
+   "nuages": "nuages_20261218T16.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 16:00",
+    "GOES-Est 15:40",
+    "GOES-Ouest 15:40",
+    "Himawari 15:40",
+    "Meteosat 0° 15:30",
+    "Meteosat océan Indien 15:30"
+   ],
+   "nuages_t": "2026-12-18T15:40:00Z",
+   "pluie": "pluie_20261218T16.png",
+   "pluie_t": "2026-12-18T10:30:00Z",
+   "vents": "vents_20261218T16.png",
+   "vents_run": "2026-12-18T12:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-18T17:00:00Z",
+   "nuages": "nuages_20261218T17.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 17:00",
+    "GOES-Est 16:40",
+    "GOES-Ouest 16:40",
+    "Himawari 16:40",
+    "Meteosat 0° 16:30",
+    "Meteosat océan Indien 16:30"
+   ],
+   "nuages_t": "2026-12-18T16:40:00Z",
+   "pluie": "pluie_20261218T17.png",
+   "pluie_t": "2026-12-18T11:30:00Z",
+   "vents": "vents_20261218T17.png",
+   "vents_run": "2026-12-18T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T18:00:00Z",
+   "nuages": "nuages_20261218T18.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 18:00",
+    "GOES-Est 17:40",
+    "GOES-Ouest 17:40",
+    "Himawari 17:40",
+    "Meteosat 0° 17:30",
+    "Meteosat océan Indien 17:30"
+   ],
+   "nuages_t": "2026-12-18T17:40:00Z",
+   "pluie": "pluie_20261218T18.png",
+   "pluie_t": "2026-12-18T12:30:00Z",
+   "vents": "vents_20261218T18.png",
+   "vents_run": "2026-12-18T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T19:00:00Z",
+   "nuages": "nuages_20261218T19.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 19:00",
+    "GOES-Est 18:40",
+    "GOES-Ouest 18:40",
+    "Himawari 18:40",
+    "Meteosat 0° 18:30",
+    "Meteosat océan Indien 18:30"
+   ],
+   "nuages_t": "2026-12-18T18:40:00Z",
+   "pluie": "pluie_20261218T19.png",
+   "pluie_t": "2026-12-18T13:30:00Z",
+   "vents": "vents_20261218T19.png",
+   "vents_run": "2026-12-18T12:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-18T20:00:00Z",
+   "nuages": "nuages_20261218T20.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 20:00",
+    "GOES-Est 19:10",
+    "GOES-Ouest 19:40",
+    "Himawari 19:40",
+    "Meteosat 0° 19:30",
+    "Meteosat océan Indien 19:30"
+   ],
+   "nuages_t": "2026-12-18T19:40:00Z",
+   "pluie": "pluie_20261218T20.png",
+   "pluie_t": "2026-12-18T14:30:00Z",
+   "vents": "vents_20261218T20.png",
+   "vents_run": "2026-12-18T12:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-18T21:00:00Z",
+   "nuages": "nuages_20261218T21.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 21:00",
+    "GOES-Est 20:40",
+    "GOES-Ouest 20:40",
+    "Himawari 20:40",
+    "Meteosat 0° 20:30",
+    "Meteosat océan Indien 20:30"
+   ],
+   "nuages_t": "2026-12-18T20:40:00Z",
+   "pluie": "pluie_20261218T21.png",
+   "pluie_t": "2026-12-18T15:30:00Z",
+   "vents": "vents_20261218T21.png",
+   "vents_run": "2026-12-18T18:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-18T22:00:00Z",
+   "nuages": "nuages_20261218T22.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 22:00",
+    "GOES-Est 21:40",
+    "GOES-Ouest 21:40",
+    "Himawari 21:40",
+    "Meteosat 0° 21:30",
+    "Meteosat océan Indien 21:30"
+   ],
+   "nuages_t": "2026-12-18T21:40:00Z",
+   "pluie": "pluie_20261218T22.png",
+   "pluie_t": "2026-12-18T16:30:00Z",
+   "vents": "vents_20261218T22.png",
+   "vents_run": "2026-12-18T18:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-18T23:00:00Z",
+   "nuages": "nuages_20261218T23.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 23:00",
+    "GOES-Est 22:40",
+    "GOES-Ouest 22:40",
+    "Himawari 22:40",
+    "Meteosat 0° 22:30",
+    "Meteosat océan Indien 22:30"
+   ],
+   "nuages_t": "2026-12-18T22:40:00Z",
+   "pluie": "pluie_20261218T23.png",
+   "pluie_t": "2026-12-18T17:30:00Z",
+   "vents": "vents_20261218T23.png",
+   "vents_run": "2026-12-18T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T00:00:00Z",
+   "nuages": "nuages_20261219T00.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 00:00",
+    "GOES-Est 23:40",
+    "GOES-Ouest 23:40",
+    "Himawari 23:40",
+    "Meteosat 0° 23:30",
+    "Meteosat océan Indien 23:30"
+   ],
+   "nuages_t": "2026-12-18T23:40:00Z",
+   "pluie": "pluie_20261219T00.png",
+   "pluie_t": "2026-12-18T18:30:00Z",
+   "vents": "vents_20261219T00.png",
+   "vents_run": "2026-12-18T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T01:00:00Z",
+   "nuages": "nuages_20261219T01.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 01:00",
+    "GOES-Est 00:40",
+    "GOES-Ouest 00:40",
+    "Himawari 00:40",
+    "Meteosat 0° 00:30",
+    "Meteosat océan Indien 00:30"
+   ],
+   "nuages_t": "2026-12-19T00:40:00Z",
+   "pluie": "pluie_20261219T01.png",
+   "pluie_t": "2026-12-18T19:30:00Z",
+   "vents": "vents_20261219T01.png",
+   "vents_run": "2026-12-18T18:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T02:00:00Z",
+   "nuages": "nuages_20261219T02.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 02:00",
+    "GOES-Est 01:40",
+    "GOES-Ouest 01:40",
+    "Himawari 01:40",
+    "Meteosat 0° 01:30",
+    "Meteosat océan Indien 01:30"
+   ],
+   "nuages_t": "2026-12-19T01:40:00Z",
+   "pluie": "pluie_20261219T02.png",
+   "pluie_t": "2026-12-18T20:30:00Z",
+   "vents": "vents_20261219T02.png",
+   "vents_run": "2026-12-18T18:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-19T03:00:00Z",
+   "nuages": "nuages_20261219T03.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 03:00",
+    "GOES-Est 02:40",
+    "GOES-Ouest 02:40",
+    "Himawari 02:30",
+    "Meteosat 0° 02:30",
+    "Meteosat océan Indien 02:30"
+   ],
+   "nuages_t": "2026-12-19T02:40:00Z",
+   "pluie": "pluie_20261219T03.png",
+   "pluie_t": "2026-12-18T21:30:00Z",
+   "vents": "vents_20261219T03.png",
+   "vents_run": "2026-12-19T00:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-19T04:00:00Z",
+   "nuages": "nuages_20261219T04.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 04:00",
+    "GOES-Est 03:40",
+    "GOES-Ouest 03:40",
+    "Himawari 03:40",
+    "Meteosat 0° 03:30",
+    "Meteosat océan Indien 03:30"
+   ],
+   "nuages_t": "2026-12-19T03:40:00Z",
+   "pluie": "pluie_20261219T04.png",
+   "pluie_t": "2026-12-18T22:30:00Z",
+   "vents": "vents_20261219T04.png",
+   "vents_run": "2026-12-19T00:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-19T05:00:00Z",
+   "nuages": "nuages_20261219T05.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 05:00",
+    "GOES-Est 04:40",
+    "GOES-Ouest 04:40",
+    "Himawari 04:40",
+    "Meteosat 0° 04:30",
+    "Meteosat océan Indien 04:30"
+   ],
+   "nuages_t": "2026-12-19T04:40:00Z",
+   "pluie": "pluie_20261219T05.png",
+   "pluie_t": "2026-12-18T23:30:00Z",
+   "vents": "vents_20261219T05.png",
+   "vents_run": "2026-12-19T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T06:00:00Z",
+   "nuages": "nuages_20261219T06.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 06:00",
+    "GOES-Est 05:40",
+    "GOES-Ouest 05:40",
+    "Himawari 05:40",
+    "Meteosat 0° 05:30",
+    "Meteosat océan Indien 05:30"
+   ],
+   "nuages_t": "2026-12-19T05:40:00Z",
+   "pluie": "pluie_20261219T06.png",
+   "pluie_t": "2026-12-19T00:30:00Z",
+   "vents": "vents_20261219T06.png",
+   "vents_run": "2026-12-19T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T07:00:00Z",
+   "nuages": "nuages_20261219T07.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 07:00",
+    "GOES-Est 06:40",
+    "GOES-Ouest 06:40",
+    "Himawari 06:40",
+    "Meteosat 0° 06:30",
+    "Meteosat océan Indien 06:30"
+   ],
+   "nuages_t": "2026-12-19T06:40:00Z",
+   "pluie": "pluie_20261219T07.png",
+   "pluie_t": "2026-12-19T01:30:00Z",
+   "vents": "vents_20261219T07.png",
+   "vents_run": "2026-12-19T00:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T08:00:00Z",
+   "nuages": "nuages_20261219T08.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 08:00",
+    "GOES-Est 07:40",
+    "GOES-Ouest 07:40",
+    "Himawari 07:40",
+    "Meteosat 0° 07:30",
+    "Meteosat océan Indien 07:30"
+   ],
+   "nuages_t": "2026-12-19T07:40:00Z",
+   "pluie": "pluie_20261219T08.png",
+   "pluie_t": "2026-12-19T02:30:00Z",
+   "vents": "vents_20261219T08.png",
+   "vents_run": "2026-12-19T00:00:00Z",
+   "vents_echeance": 9
+  },
+  {
+   "t": "2026-12-19T09:00:00Z",
+   "nuages": "nuages_20261219T09.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 09:00",
+    "GOES-Est 08:40",
+    "GOES-Ouest 08:40",
+    "Himawari 08:40",
+    "Meteosat 0° 08:30",
+    "Meteosat océan Indien 08:30"
+   ],
+   "nuages_t": "2026-12-19T08:40:00Z",
+   "pluie": "pluie_20261219T09.png",
+   "pluie_t": "2026-12-19T03:30:00Z",
+   "vents": "vents_20261219T09.png",
+   "vents_run": "2026-12-19T06:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-19T10:00:00Z",
+   "nuages": "nuages_20261219T10.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 10:00",
+    "GOES-Est 09:40",
+    "GOES-Ouest 09:40",
+    "Himawari 09:40",
+    "Meteosat 0° 09:30",
+    "Meteosat océan Indien 09:30"
+   ],
+   "nuages_t": "2026-12-19T09:40:00Z",
+   "pluie": "pluie_20261219T10.png",
+   "pluie_t": "2026-12-19T04:30:00Z",
+   "vents": "vents_20261219T10.png",
+   "vents_run": "2026-12-19T06:00:00Z",
+   "vents_echeance": 3
+  },
+  {
+   "t": "2026-12-19T11:00:00Z",
+   "nuages": "nuages_20261219T11.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 11:00",
+    "GOES-Est 10:40",
+    "GOES-Ouest 10:40",
+    "Himawari 10:40",
+    "Meteosat 0° 10:30",
+    "Meteosat océan Indien 10:30"
+   ],
+   "nuages_t": "2026-12-19T10:40:00Z",
+   "pluie": "pluie_20261219T11.png",
+   "pluie_t": "2026-12-19T05:30:00Z",
+   "vents": "vents_20261219T11.png",
+   "vents_run": "2026-12-19T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T12:00:00Z",
+   "nuages": "nuages_20261219T12.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 12:00",
+    "GOES-Est 11:40",
+    "GOES-Ouest 11:40",
+    "Himawari 11:40",
+    "Meteosat 0° 11:30",
+    "Meteosat océan Indien 11:30"
+   ],
+   "nuages_t": "2026-12-19T11:40:00Z",
+   "pluie": "pluie_20261219T12.png",
+   "pluie_t": "2026-12-19T06:30:00Z",
+   "vents": "vents_20261219T12.png",
+   "vents_run": "2026-12-19T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T13:00:00Z",
+   "nuages": "nuages_20261219T13.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 13:00",
+    "GOES-Est 12:40",
+    "GOES-Ouest 12:40",
+    "Himawari 12:40",
+    "Meteosat 0° 12:30",
+    "Meteosat océan Indien 12:30"
+   ],
+   "nuages_t": "2026-12-19T12:40:00Z",
+   "pluie": "pluie_20261219T13.png",
+   "pluie_t": "2026-12-19T07:30:00Z",
+   "vents": "vents_20261219T13.png",
+   "vents_run": "2026-12-19T06:00:00Z",
+   "vents_echeance": 6
+  },
+  {
+   "t": "2026-12-19T14:00:00Z",
+   "nuages": "nuages_20261219T14.jpg",
+   "nuages_sources": [
+    "EUMETSAT assemblage 14:00",
+    "GOES-Est 13:40",
+    "GOES-Ouest 13:40",
+    "Himawari 13:40",
+    "Meteosat 0° 13:30",
+    "Meteosat océan Indien 13:30"
+   ],
+   "nuages_t": "2026-12-19T13:40:00Z",
+   "pluie": "pluie_20261219T14.png",
+   "pluie_t": "2026-12-19T08:30:00Z",
+   "vents": "vents_20261219T14.png",
+   "vents_run": "2026-12-19T06:00:00Z",
+   "vents_echeance": 9
+  }
+ ],
+ "genere": "2026-12-19T14:41:45Z",
+ "erreurs": {},
+ "historique_h": 72
+}
