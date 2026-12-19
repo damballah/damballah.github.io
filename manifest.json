@@ -1,0 +1,13 @@
+{
+ "genere": "2026-12-19T14:01:13.854522+00:00",
+ "satellites": "gp.json",
+ "satellites_source": "SatNOGS (secours)",
+ "satellites_date": "2026-12-19T14:01:13.207892+00:00",
+ "catalogue": "catalogue.tsv",
+ "catalogue_source": "GCAT (secours)",
+ "catalogue_date": "2026-12-19T08:01:11.609187+00:00",
+ "erreurs": {
+  "satellites": "CelesTrak : CelesTrak en pause après un refus, jusqu'au 2026-12-19T14:02:17.435715+00:00"
+ },
+ "celestrak_pause_until": 1797688937.4357154
+}
