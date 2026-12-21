@@ -1,1 +1,25 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirection en cours...</title>
+</head>
+<body>
+    <p>Vous allez être redirigé automatiquement dans 2 secondes.</p>
+    <p>Si la redirection ne fonctionne pas, <a id="lien-cible" href="#">cliquez ici</a>.</p>
+
+    <script>
+        // Seule URL à modifier :
+        const URL_CIBLE = "https://miaw.tv/";
+
+        const lien = document.getElementById("lien-cible");
+        lien.href = URL_CIBLE;
+
+        setTimeout(() => {
+            window.location.replace(URL_CIBLE);
+        }, 2000);
+    </script>
+</body>
+</html>
