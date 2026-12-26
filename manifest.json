@@ -1,0 +1,11 @@
+{
+ "genere": "2026-12-26T11:01:13.558142+00:00",
+ "satellites": "gp.json",
+ "satellites_source": "CelesTrak",
+ "satellites_date": "2026-12-26T11:01:12.652062+00:00",
+ "catalogue": "catalogue.tsv",
+ "catalogue_source": "GCAT (secours)",
+ "catalogue_date": "2026-12-26T08:05:54.457007+00:00",
+ "erreurs": {},
+ "celestrak_pause_until": 1797688937.4357154
+}
